@@ -22,6 +22,8 @@ a{color:var(--royal);text-decoration:none}
 .main-nav a{color:var(--navy);font-weight:500;padding:6px 2px;border-bottom:2px solid transparent}
 .main-nav a:hover,.main-nav a.active{color:var(--royal);border-color:var(--royal)}
 .nav-cta{padding:10px 20px}
+.btn-wa{background:#25D366;color:#fff;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(18,140,70,.35)}
+.btn-wa:hover{background:#1EBE5B;color:#fff;transform:translateY(-2px)}
 .hamburger{display:none;background:none;border:0;cursor:pointer;padding:8px}
 .hamburger span{display:block;width:26px;height:3px;background:var(--navy);margin:5px 0;border-radius:2px;transition:.3s}
 .hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
@@ -140,13 +142,8 @@ a{color:var(--royal);text-decoration:none}
 .main-nav ul{flex-direction:column;gap:0;padding:10px 4%}
 .main-nav ul li{border-top:1px solid var(--grey)}
 .main-nav a{display:block;padding:12px 4px}
-.hamburger{display:block}.nav-cta{display:none}
+.hamburger{display:block;order:3}.nav-cta{display:inline-flex;order:2;padding:9px 11px;margin-left:auto}.nav-cta .wa-text{display:none}
 }
 @media(max-width:560px){.cards-3,.portfolio-grid,.why-grid,.process-grid,.form-row{grid-template-columns:1fr}.section{padding:60px 0}.footer-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-.wa-float{position:fixed;right:22px;bottom:22px;z-index:999;display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#fff;font-weight:700;font-size:.95rem;padding:13px 20px 13px 14px;border-radius:999px;box-shadow:0 10px 30px rgba(18,140,70,.45);text-decoration:none;transition:transform .25s,box-shadow .25s;animation:waPulse 2.6s infinite}
-.wa-float:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 36px rgba(18,140,70,.5);color:#fff}
-.wa-float svg{flex:0 0 auto}
-@keyframes waPulse{0%{box-shadow:0 10px 30px rgba(18,140,70,.45),0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 10px 30px rgba(18,140,70,.45),0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 10px 30px rgba(18,140,70,.45),0 0 0 0 rgba(37,211,102,0)}}
-@media(max-width:560px){.wa-float{right:16px;bottom:16px;padding:13px}.wa-float span{display:none}}
