@@ -1,5 +1,7 @@
 # Digital Marketing Hub (DMH)
 
+> Update 30 Nov 2026: at the owner's request the contact form and the demo portfolio section were removed — this is now a simple landing page for running ads (Hero, About, Services, Why Choose DMH, Process, FAQs, Contact with Call/WhatsApp/Email buttons). The portfolio image folders remain in the repo for future use; the portfolio instructions below apply only if the section is restored.
+
 Single-page portfolio website for **Digital Marketing Hub** — SEO, Google Ads Management & Web Development.
 Tagline: *Smart Strategies. Measurable Growth.*
 Hosted free on GitHub Pages. One page only: all sections live in `index.html`.
@@ -24,7 +26,7 @@ favicon.svg  sitemap.xml  robots.txt  .nojekyll
 Replace `assets/logo/dmh-logo.svg` with your new logo file (keep the same filename, or update the two `<img src="assets/logo/dmh-logo.svg">` references in `index.html` — header and footer). Favicon: replace `favicon.svg`.
 
 ### 2. Email & phone
-Search `index.html` for `hello@example.com` and `+1 (202) 555-0148` and replace every occurrence (contact card, footer, and the JSON-LD block in `<head>` — also update `+1-202-555-0148` there). Remove the "(temporary placeholder)" notes. Then enable the WhatsApp/Email buttons in the Contact section by replacing the disabled `<button>` elements with links, e.g. `<a class="btn btn-white" href="https://wa.me/1XXXXXXXXXX">WhatsApp</a>` and `<a class="btn btn-white" href="mailto:you@example.com">Email Us</a>`.
+Current contact details (set 30 Nov 2026): email `dmarketinghub468@gmail.com`, phone/WhatsApp `+1 (659) 229-0337`. To change them, search `index.html` for the email, `229-0337`, `16592290337` (used in tel:/wa.me links) and `+1-659-229-0337` (JSON-LD in `<head>`) and replace every occurrence.
 
 ### 3. Social media links
 In the Contact section and footer, replace each placeholder `<span title="...">` inside `.socials` with a link, e.g. `<a href="https://www.linkedin.com/company/..." aria-label="Digital Marketing Hub on LinkedIn">in</a>` (style links like the spans, or reuse the same circle style).
@@ -44,8 +46,8 @@ Same process, using `assets/images/web-development/` and cards with `data-catego
 ### 8. Testimonials & achievements
 The Testimonials section in `index.html` is hidden (`hidden` attribute, search for `id="testimonials"`). Only activate it with genuine, permission-granted reviews: remove `hidden` and `aria-hidden="true"`, then paste real testimonials using the template comment inside that section. Achievements placeholder: search for `id="achievements"`.
 
-### 9. Contact form
-The form is in demonstration mode (it does not send data). To receive enquiries, point it to a form service (e.g. Formspree) by adding their form `action` URL, or replace it with the service's embed code.
+### 9. Contact (no form)
+The contact form was removed on 30 Nov 2026 at the owner's request — the page is a simple landing page for ads. Contact is via the Call, WhatsApp (wa.me/16592290337) and Email buttons in the Contact section.
 
 ### 10. Google Search Console
 Add the site in Search Console, paste Google's verification meta tag where marked in `<head>`, and submit `sitemap.xml`.
