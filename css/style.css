@@ -71,7 +71,6 @@ a{color:var(--royal);text-decoration:none}
 .card-body p{font-size:.93rem;color:var(--muted);flex:1}
 .view-btn{align-self:flex-start;background:none;border:0;color:var(--royal);font-weight:700;cursor:pointer;padding:4px 0;font-size:.95rem}
 .view-btn:hover{text-decoration:underline}
-.demo-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:26px}
 /* Why */
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .why-item{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px;transition:.2s}
