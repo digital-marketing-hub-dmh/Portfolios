@@ -115,7 +115,7 @@ a{color:var(--royal);text-decoration:none}
 .site-footer ul{list-style:none;display:grid;gap:9px}
 .site-footer a{color:#CBD5E1}.site-footer a:hover{color:var(--light)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.9rem}
-.footer-logo{filter:brightness(0) invert(1);height:44px;width:auto;margin-bottom:14px}
+.footer-logo{height:44px;width:auto;margin-bottom:14px}
 /* Lightbox */
 .lightbox{position:fixed;inset:0;background:rgba(15,23,42,.92);display:none;align-items:center;justify-content:center;z-index:2000;padding:20px}
 .lightbox.open{display:flex}
