@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umarfqrooqseo.github.io/digital-marketing-hub/sitemap.xml
